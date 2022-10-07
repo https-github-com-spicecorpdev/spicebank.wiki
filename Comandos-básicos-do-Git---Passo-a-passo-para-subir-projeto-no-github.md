@@ -1,3 +1,6 @@
+# AVISAR ANTES E APÓS SUBIR UM NOVO PUSH PARA EVITAR CONFLITO DE PULL REQUEST.
+# NÃO DAR PUSH AO MESMO TEMPO QUE OUTRA PESSOA.
+
 # 1.0 Clonar repositório
 
 ### $`git clone <copiar link do repositório no github(https ou ssh)>` <nome da pasta que ficará o clone>(opcional)
