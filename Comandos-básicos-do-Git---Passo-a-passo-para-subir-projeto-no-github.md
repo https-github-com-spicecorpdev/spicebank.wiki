@@ -25,6 +25,12 @@
 
 **``NUNCA`` colocar / (barra) ou espaço no nome da branch, separar o nome por - (traço) e SEMPRE EM INGLÊS**
 
+QUANDO HOUVER CORREÇÃO EM ALGUMA FUNCIONALIDADE
+criar nova branch com o padrão a seguir:
+
+### $`git checkout -b <fix/nome-da-area-traço-nome-da-branch>`
+ - Exemplo: feature/backend-function-login
+
 # 3.0 Adicionar seus arquivos na pasta do projeto clonado dentro das respectivas pastas ou fazer suas alterações nos arquivos existentes
 
 # 4.0 Comando para verificar status, adicionar alterações no git, commitar e dar push das alterações:
